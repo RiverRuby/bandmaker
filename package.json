@@ -9,7 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@photon-ai/chat-adapter-imessage": "3.2.1",
+    "@vercel/blob": "^2.9.0",
     "@vercel/connect": ">=0.5.0",
+    "@vercel/oidc": "^5.0.0",
     "ai": "^7.0.172",
     "eve": "^1.6.1",
     "next": "16.4.6",
